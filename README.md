@@ -37,7 +37,7 @@ python manage.py test
 Note: the database file (db.sqlite3) is not on GitHub, so after `migrate` the library is empty. Add books and members in the admin.
 
 ## 2. Video
-
+https://drive.google.com/file/d/19kaNLRaKjc874j-GIoT3D0pAc8i35Cx2/view?usp=sharing
 
 ## What the app does
 - Book (title, author, available), Member (name, email) and Loan (member, book, borrowed_at) models, all registered in the admin.
